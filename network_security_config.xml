@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">pifra.gov.pk</domain>
+        <domain includeSubdomains="true">fabs.gov.pk</domain>
+        <domain includeSubdomains="true">kp.gov.pk</domain>
+        <domain includeSubdomains="true">pndkp.gov.pk</domain>
+        <domain includeSubdomains="true">agkhyberpakhtunkhwa.gov.pk</domain>
+    </domain-config>
+</network-security-config>
