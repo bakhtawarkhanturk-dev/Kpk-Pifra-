@@ -1,22 +1,33 @@
-# KPK PIFRA App
 
-A mobile application for easy access to the official PIFRA portal.
+name: Android APK Build
 
-## Features
-- Monthly Budget Details
-- Salary Information
-- Expenditure Heads
-- Direct PIFRA Portal Access
-- Simple User Interface
-- Quick Navigation
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-## Department
-Higher Education Department  
-Archives & Libraries  
-Government of Khyber Pakhtunkhwa, Peshawar.
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-## Official PIFRA Portal
-https://m.pifra.gov.pk/DDOALV
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
----
-**Powered by Bakhtawar Khan**
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: KPK-PIFRA-APK
+          path: app/build/outputs/apk/debug/*.apk
