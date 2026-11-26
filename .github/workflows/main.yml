@@ -1,5 +1,5 @@
 
-name: Android APK Build
+name: KPK PIFRA Web Build
 
 on:
   workflow_dispatch:
@@ -15,19 +15,19 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Set up JDK
-        uses: actions/setup-java@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          distribution: temurin
-          java-version: '17'
+          node-version: 20
 
-      - name: Build APK
-        run: |
-          chmod +x gradlew
-          ./gradlew assembleDebug
+      - name: Install Dependencies
+        run: npm install
 
-      - name: Upload APK
+      - name: Build App
+        run: npm run build
+
+      - name: Upload Build
         uses: actions/upload-artifact@v4
         with:
-          name: KPK-PIFRA-APK
-          path: app/build/outputs/apk/debug/*.apk
+          name: KPK-PIFRA-Build
+          path: dist/
