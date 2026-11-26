@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KPK PIFRA</string>
+    <string name="cd_kpk_emblem">Official Government of Khyber Pakhtunkhwa Emblem</string>
+    <string name="cd_enter_portal">Enter PIFRA Portal</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh page</string>
+    <string name="cd_open_browser">Open in external browser</string>
+    <string name="cd_secure_connection">Secure HTTPS connection</string>
+
+    <string name="gov_kpk_title">GOVERNMENT OF KHYBER PAKHTUNKHWA</string>
+    <string name="dept_heading">PIFRA Payroll &amp; Financial Portal</string>
+    <string name="dept_subheading">Finance, Accounts &amp; Salary Services • Khyber Pakhtunkhwa</string>
+    <string name="portal_card_badge">OFFICIAL E-SERVICES GATEWAY</string>
+    <string name="portal_card_title">Employee Salary Slip &amp; Financial Reporting</string>
+    <string name="portal_card_description">Access the official Project to Improve Financial Reporting and Auditing (PIFRA) portal for monthly pay slips, email registration, bill tracking, and departmental accounts.</string>
+    <string name="btn_enter">ENTER</string>
+    <string name="quick_access_title">Direct Departmental Portals</string>
+    <string name="govt_code_title">KPK PIFRA Registration Tip</string>
+    <string name="govt_code_desc">Use Government Code \"N\" for KPK Provincial employees or \"DGN\" for District Government KP staff when registering on PIFRA.</string>
+    <string name="powered_by_footer">Powered by Bakhtawar Khan</string>
+    <string name="emblem_retry">Tap to reload emblem</string>
+    <string name="portal_loading">Loading official portal…</string>
+    <string name="portal_error_title">Unable to reach portal</string>
+    <string name="portal_error_desc">Please verify your internet connection or open the PIFRA website in your device browser.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_open_external">Open in Browser</string>
+</resources>
